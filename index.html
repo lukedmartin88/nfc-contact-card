@@ -4,6 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Digital Contact Card | NFC Scan</title>
+    <!-- Load Inter Font from Google Fonts for brand aesthetic (NEW) -->
+    <link href="https://fonts.googleapis.com/css?family=Inter:400,600,700&display=swap" rel="stylesheet">
     <!-- Load Tailwind CSS from CDN --><script src="https://cdn.tailwindcss.com"></script>
     <!-- Load Lucide Icons --><script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
     <style>
@@ -107,7 +109,7 @@
                     <span id="display-email"></span>
                 </a>
                 
-                <!-- Website --><a id="link-website" target="_blank" class="flex items-center text-gray-700 hover:text-discovery transition-colors">
+                <!-- Website --><a id="link-website" target="_blank" rel="noopener noreferrer" class="flex items-center text-gray-700 hover:text-discovery transition-colors">
                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-globe-2 text-discovery mr-3"><path d="M21.54 15H17a2 2 0 0 0-2 2v4.54"/><path d="M7 3.34V5a3 3 0 0 0 3 3v0a2 2 0 0 1 2 2v0c0 1.5-1 2-2 2"/><path d="M10 2c-.52 1.4-1.72 2.7-3 4-1.32 1.48-2.52 2.78-3 4"/><path d="M2 7.5l.43-2.4c.3-1.6 1.76-2.67 3.35-2.67H19.2c1.7 0 3.2 1.25 3.3 3l.08.75"/><path d="M2.5 12.3c.7-1.7 2.4-3.7 5.7-4.14"/><path d="M12.7 21.6c.7-1.5 1.5-3.3 1.5-4.5"/><path d="M17.42 16.6c.94-1.78 1.42-3.66 1.58-4.57"/><path d="M7.7 21.7c-1.1-1.3-2.1-2.8-2.6-4.4"/><path d="M3.7 15.6c-.84-2.12-1.12-4.12-1.2-5.6"/><path d="M19 12a7 7 0 1 0 0 0"/></svg>
                     <span id="display-website" class="truncate"></span>
                 </a>
@@ -143,7 +145,7 @@
                 </span>
             </button>
             
-            <!-- NEW: Dedicated WhatsApp Link --><a id="action-whatsapp" target="_blank" class="w-full py-3 px-4 rounded-lg text-white font-semibold uppercase tracking-wider bg-[#25D366] transition-all duration-200 hover:scale-[1.02] active:scale-[0.98]">
+            <!-- NEW: Dedicated WhatsApp Link --><a id="action-whatsapp" target="_blank" rel="noopener noreferrer" class="w-full py-3 px-4 rounded-lg text-white font-semibold uppercase tracking-wider bg-[#25D366] transition-all duration-200 hover:scale-[1.02] active:scale-[0.98]">
                 <span class="flex items-center justify-center">
                     <!-- Updated, cleaner WhatsApp SVG Icon --><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="none" class="mr-2">
                         <path d="M12 2C6.477 2 2 6.477 2 12c0 3.313 1.282 6.307 3.36 8.324l-1.096 4.384 4.544-1.196c1.864 1.018 3.968 1.588 6.192 1.588 5.523 0 10-4.477 10-10C22 6.477 17.523 2 12 2zm3.84 15.228c-.14-.236-.856-.566-1.124-.666-.268-.1-.462-.15-.656.1-.194.25-.75.664-.922.846-.172.182-.344.204-.64.086-.296-.118-1.246-.458-2.37-1.464-1.226-1.1-2.03-2.456-2.26-2.85-.23-.394-.012-.608.172-.78.17-.168.384-.394.576-.63.192-.236.256-.472.384-.71.128-.238.064-.448-.032-.686-.096-.238-.856-2.062-1.176-2.83-.32-.77-.64-.664-.87-.664-.23 0-.5-.03-.78-.03-.28 0-.74.102-1.12.556-.38.454-1.464 1.458-1.464 3.542 0 2.084 1.5 4.02 1.714 4.304.214.284 2.924 4.73 7.03 6.574 4.106 1.844 4.88 1.54 5.76.074.88-.306 1.122-1.258.948-1.574z"/>
@@ -163,24 +165,24 @@
 
             <!-- Social Links (2x2 grid) --><div class="grid grid-cols-2 gap-3">
                 
-                <a id="action-linkedin" target="_blank" class="py-3 text-center border border-gray-300 rounded-lg text-gray-700 font-medium hover:bg-gray-100 transition-colors flex items-center justify-center">
+                <a id="action-linkedin" target="_blank" rel="noopener noreferrer" class="py-3 text-center border border-gray-300 rounded-lg text-gray-700 font-medium hover:bg-gray-100 transition-colors flex items-center justify-center">
                     <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin mr-2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
                     LinkedIn
                 </a>
                 
-                <a id="action-youtube" target="_blank" class="py-3 text-center border border-gray-300 rounded-lg text-gray-700 font-medium hover:bg-gray-100 transition-colors flex items-center justify-center">
+                <a id="action-youtube" target="_blank" rel="noopener noreferrer" class="py-3 text-center border border-gray-300 rounded-lg text-gray-700 font-medium hover:bg-gray-100 transition-colors flex items-center justify-center">
                     <!-- Correct YouTube SVG Icon --><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="none" class="mr-2">
                         <path d="M12.72 2.112a.96.96 0 0 0-.61 0C9.663 2.5 2.5 4.316 2.5 12s7.163 9.5 9.61 9.888a.96.96 0 0 0 .61 0C14.337 21.5 21.5 19.684 21.5 12s-7.163-9.5-9.61-9.888zM10.5 16V8l6 4-6 4z"/>
                     </svg>
                     YouTube
                 </a>
                 
-                <a id="action-instagram" target="_blank" class="py-3 text-center border border-gray-300 rounded-lg text-gray-700 font-medium hover:bg-gray-100 transition-colors flex items-center justify-center">
+                <a id="action-instagram" target="_blank" rel="noopener noreferrer" class="py-3 text-center border border-gray-300 rounded-lg text-gray-700 font-medium hover:bg-gray-100 transition-colors flex items-center justify-center">
                     <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-instagram mr-2"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
                     Instagram
                 </a>
                 
-                <a id="action-facebook" target="_blank" class="py-3 text-center border border-gray-300 rounded-lg text-gray-700 font-medium hover:bg-gray-100 transition-colors flex items-center justify-center">
+                <a id="action-facebook" target="_blank" rel="noopener noreferrer" class="py-3 text-center border border-gray-300 rounded-lg text-gray-700 font-medium hover:bg-gray-100 transition-colors flex items-center justify-center">
                     <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-facebook mr-2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
                     Facebook
                 </a>
